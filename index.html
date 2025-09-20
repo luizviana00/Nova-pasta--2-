@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+
+
+
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Luiz Viana</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="section home">
+            <div class="container">
+                <div class="home-content">
+                    <img src="imagem/luizviana.jpg" alt="Foto de Perfil" class="profile-pic">
+                    <h2>Olá, eu sou Luiz Viana</h2>
+                    <p>Um desenvolvedor apaixonado por criar soluções inovadoras e funcionais.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section sobre">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <p>Sou um desenvolvedor web em HTML é CSS e JavaScript. Tenho paixão por aprender novas tecnologias e aplicar meu conhecimento para criar experiências digitais incríveis. Nos últimos anos, dediquei-me a aprimorar minhas habilidades em desenvolvimento front-end, com foco em design responsivo e usabilidade. Meu objetivo é sempre entregar projetos de alta qualidade que superem as expectativas.</p>
+            </div>
+        </section>
+
+        <section id="projetos" class="section projetos">
+            <div class="container">
+                <h2>Meus Projetos</h2>
+                <div class="projetos-grid">
+                    <div class="card">
+                        <h3>Projeto 1</h3>
+                        <p>Uma breve descrição do Projeto 1, destacando suas principais características e tecnologias utilizadas.</p>
+                        <a href="#" target="_blank" class="btn">Ver Projeto</a>
+                    </div>
+                    <div class="card">
+                        <h3>Projeto 2</h3>
+                        <p>Uma breve descrição do Projeto 2, destacando suas principais características e tecnologias utilizadas.</p>
+                        <a href="#" target="_blank" class="btn">Ver Projeto</a>
+                    </div>
+                    <div class="card">
+                        <h3>Projeto 3</h3>
+                        <p>Uma breve descrição do Projeto 3, destacando suas principais características e tecnologias utilizadas.</p>
+                        <a href="#" target="_blank" class="btn">Ver Projeto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contato">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Luiz.C.Viana. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
