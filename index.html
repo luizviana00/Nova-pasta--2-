@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
 
@@ -20,6 +23,7 @@
                     <li><a href="#projetos">Projetos</a></li>
                     <li><a href="#contato">Contato</a></li>
                 </ul>
+                
             </nav>
         </div>
     </header>
@@ -38,7 +42,7 @@
         <section id="sobre" class="section sobre">
             <div class="container">
                 <h2>Sobre Mim</h2>
-                <p>Sou um desenvolvedor web em HTML é CSS e JavaScript. Tenho paixão por aprender novas tecnologias e aplicar meu conhecimento para criar experiências digitais incríveis. Nos últimos anos, dediquei-me a aprimorar minhas habilidades em desenvolvimento front-end, com foco em design responsivo e usabilidade. Meu objetivo é sempre entregar projetos de alta qualidade que superem as expectativas.</p>
+                <p>Sou um desenvolvedor web em <i>HTML é CSS e JavaScript</i>. Tenho paixão por aprender novas tecnologias e aplicar meu conhecimento para criar experiências digitais incríveis. Nos últimos anos, dediquei-me a aprimorar minhas habilidades em desenvolvimento front-end, com foco em design responsivo e usabilidade. Meu objetivo é sempre entregar projetos de alta qualidade que superem as expectativas.</p>
             </div>
         </section>
 
@@ -48,8 +52,8 @@
                 <div class="projetos-grid">
                     <div class="card">
                         <h3>Projeto 1</h3>
-                        <p>Uma breve descrição do Projeto 1, destacando suas principais características e tecnologias utilizadas.</p>
-                        <a href="#" target="_blank" class="btn">Ver Projeto</a>
+                        <p>Estou trabalhando em um pequeno projeto que ainda está em fase de desenvolvimento. A ideia está tomando forma aos poucos, e cada etapa traz novas melhorias. Mesmo simples, o objetivo é criar algo útil e com potêncial para crescer..</p>
+                        <a href="" target="_blank" class="btn">Ver Projeto</a>
                     </div>
                     <div class="card">
                         <h3>Projeto 2</h3>
@@ -61,8 +65,14 @@
                         <p>Uma breve descrição do Projeto 3, destacando suas principais características e tecnologias utilizadas.</p>
                         <a href="#" target="_blank" class="btn">Ver Projeto</a>
                     </div>
+                    <div class="card">
+                        <h3>Projeto 4</h3>
+                        <p>Uma breve descrição do Projeto 3, destacando suas principais características e tecnologias utilizadas.</p>
+                        <a href="#" target="_blank" class="btn">Ver Projeto</a>
+                    </div>
                 </div>
             </div>
+            
         </section>
 
         <section id="contato" class="section contato">
@@ -78,6 +88,10 @@
                         <input type="email" id="email" name="email" required>
                     </div>
                     <div class="form-group">
+                        <label for="Contato">Telefone:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
                         <label for="mensagem">Mensagem:</label>
                         <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
                     </div>
@@ -86,10 +100,15 @@
             </div>
         </section>
     </main>
+     
+        <script>
+            window.onload = function(){
+            alert('seja bem vindo ao meu portiflio'); }
+        </script>
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Luiz.C.Viana. Todos os direitos reservados.</p>
+            <p>&copy; 2025 Luiz.Viana. Todos os direitos reservados.</p>
         </div>
     </footer>
 </body>
